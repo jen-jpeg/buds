@@ -78,13 +78,13 @@ const FAQ_SECTIONS: FaqSection[] = [
         id: "buds-pro-trial",
         question: "How does the Buds Pro trial and subscription work?",
         answer:
-          "The annual plan includes a 14-day free trial for eligible new subscribers. When the trial ends, the annual subscription starts and renews until you cancel. Lifetime is a one-time purchase and does not renew. The paywall shows the current price before you buy.",
+          "The annual plan includes a 14-day free trial for eligible new subscribers. When the trial ends, the annual subscription starts and renews until you cancel. Lifetime is a one-time purchase and does not renew.",
       },
       {
         id: "cancel-restore-pro",
         question: "How do I cancel or restore Buds Pro?",
         answer:
-          "Cancel an annual subscription in your Apple ID or Google Play subscription settings. Settings → Buds Pro also has Manage subscription while annual is active. Deleting the app does not cancel a subscription. To restore, open Settings → Buds Pro → Restore purchases on the same App Store or Play account that bought Pro.",
+          "Cancel an annual subscription in your Apple ID or Google Play subscription settings. Settings → Buds Pro also has a Manage subscription button. Deleting the app does not cancel a subscription. To restore, open Settings → Buds Pro → Restore purchases on the same App Store or Play account that bought Pro.",
       },
       {
         id: "account-required",
@@ -108,7 +108,7 @@ const FAQ_SECTIONS: FaqSection[] = [
         question: "Can you add a new flower type?",
         answer: (
           <>
-            New flower types are added over time for Buds Pro. Request one in
+            New flower types can be added over time for Buds Pro. Request one in
             Settings → Feedback, or email us at <SupportEmailLink />.
           </>
         ),
@@ -146,7 +146,7 @@ const FAQ_SECTIONS: FaqSection[] = [
         id: "export-privacy",
         question: "What is in an app backup?",
         answer:
-          "An exported app backup is a JSON file with your buds, friend groups, settings, names, contact details, notes, and plans. Anyone who gets the file can read it. Keep it somewhere you trust.",
+          "An exported app backup is a JSON file with your buds, friend groups, settings, names, contact details, notes, and plans. Anyone who gets the file can read it.",
       },
       {
         id: "delete-data",
@@ -178,7 +178,7 @@ const FAQ_SECTIONS: FaqSection[] = [
         id: "app-backup",
         question: "How do I back up or move my garden to a new phone?",
         answer:
-          "In Settings, use Export app backup to save or copy a JSON file. On the new phone, use Restore app backup. Restore replaces the garden on that device. Export before you uninstall or switch phones. We cannot recover a garden we never received.",
+          "In Settings, use Export app backup to save or copy a JSON file. On the new phone, use Restore app backup. Restore replaces the garden on that device. Export before you uninstall or switch phones. We cannot recover a garden for you since we don't save your data to any servers.",
       },
       {
         id: "water-fertilize-call",
