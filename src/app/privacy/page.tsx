@@ -4,7 +4,7 @@ import LegalDocumentPage from "../components/legal-document-page";
 
 export const metadata: Metadata = {
   title: "Privacy Policy · buds",
-  description: "Privacy policy for Buds — the friendship health tracker.",
+  description: "Privacy policy for the Buds mobile app, the friendship health tracker.",
 };
 
 const LAST_UPDATED = "December 21, 2026";
@@ -18,11 +18,11 @@ const intro = (
   <p>
     Buds is a playful friendship health tracker operated by JPEG DEV LLC
     (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). This Privacy Policy
-    describes how the Buds website and mobile app handle information. In short:
-    your garden stays on your device. We have no accounts or login, and we do
-    not upload your friend data to Buds servers. If you buy Buds Pro, Apple or
-    Google processes the payment, and RevenueCat receives purchase data so the
-    app can unlock Pro.
+    describes how the Buds mobile app handles information. In short: your garden
+    stays on your device. We have no accounts or login, and we do not upload
+    your friend data to Buds servers. If you buy Buds Pro, Apple or Google
+    processes the payment, and RevenueCat receives purchase data so the app can
+    unlock Pro.
   </p>
 );
 
@@ -39,13 +39,13 @@ const PRIVACY_SECTIONS = [
           notes, and contact details you type in yourself (phone, email, or
           social handles). Friend groups, notification settings, and flower
           choices are stored with that garden. This information stays on your
-          device or in your browser. We do not receive it.
+          device. We do not receive it.
         </p>
         <p>
           <strong>Information from import or restore.</strong> If you paste JSON
-          exported from the Buds website, or restore an app backup, that data is
-          stored locally in the same categories as above. Nothing is uploaded
-          during import or restore.
+          into the app (for example from a website export) or restore an app
+          backup, that data is stored locally in the same categories as above.
+          Nothing is uploaded during import or restore.
         </p>
         <p>
           <strong>Purchase information.</strong> If you start a Buds Pro trial,
@@ -55,18 +55,6 @@ const PRIVACY_SECTIONS = [
           an anonymous app user ID, and basic technical details such as
           platform, OS version, app version, country, and locale. We do not send
           RevenueCat your friend names, notes, or contact details.
-        </p>
-        <p>
-          <strong>Feedback you choose to send.</strong> Settings → Feedback
-          opens your mail app with the subject and message you typed. If you
-          send that email, we receive whatever you include. Do not paste friend
-          contact details unless you want us to see them.
-        </p>
-        <p>
-          <strong>Website usage.</strong> The Buds website uses Vercel Analytics
-          and Vercel Speed Insights to understand page visits and performance.
-          Those tools process technical usage data such as pages viewed, device
-          or browser type, and timing. They do not receive your garden.
         </p>
         <p>
           <strong>What we do not access.</strong> Buds does not read your device
@@ -93,8 +81,7 @@ const PRIVACY_SECTIONS = [
         </p>
         <p>
           Purchase data is used to unlock Buds Pro, restore purchases, prevent
-          fraud, and understand subscription status. Website analytics are used
-          to keep the site working and see which pages people visit.
+          fraud, and understand subscription status.
         </p>
         <p>
           We do not sell your data, use it for advertising, or profile you for
@@ -110,12 +97,11 @@ const PRIVACY_SECTIONS = [
     content: (
       <>
         <p>
-          On the website, your garden is stored in your browser&apos;s local
-          storage. On the mobile app, it is stored in on-device app storage. A
-          limited snapshot (such as friend names, flower type, health, and
-          plans) may also be shared with the Buds widget on the same device so
-          the widget can update. Widgets are a Buds Pro feature. If Pro is not
-          active, the widget does not show garden data.
+          Your garden is stored in on-device app storage. A limited snapshot
+          (such as friend names, flower type, health, and plans) may also be
+          shared with the Buds widget on the same device so the widget can
+          update. Widgets are a Buds Pro feature. If Pro is not active, the
+          widget does not show garden data.
         </p>
         <p>
           Buds does not operate a cloud backup or sync service. Your
@@ -141,15 +127,14 @@ const PRIVACY_SECTIONS = [
     content: (
       <>
         <p>
-          The website JSON editor can copy or download your garden. The mobile
-          app can export an app backup that includes buds, friend groups,
-          settings, names, contact details, notes, and plans. Anyone who
+          The mobile app can export an app backup that includes buds, friend
+          groups, settings, names, contact details, notes, and plans. Anyone who
           receives that file can read it. Store backups somewhere you trust.
         </p>
         <p>
-          Import from website adds buds from a website JSON array. Restore app
-          backup replaces the garden on that device with the backup file. Both
-          happen locally.
+          You can also paste JSON into the app to import buds (for example from
+          a website export). Restore app backup replaces the garden on that
+          device with the backup file. Both happen locally.
         </p>
       </>
     ),
@@ -173,8 +158,9 @@ const PRIVACY_SECTIONS = [
           RevenueCat acts as a service provider for that purchase processing.
         </p>
         <p>
-          Restore uses your App Store or Play account. Because Buds has no
-          login, Pro follows the store account, not a Buds username.
+          Buds has no login, so Pro is tied to the Apple or Google account that
+          bought it. If you reinstall Buds or switch devices, use Restore
+          purchases in Settings while signed into that same store account.
         </p>
       </>
     ),
@@ -219,9 +205,9 @@ const PRIVACY_SECTIONS = [
         </p>
         <p>
           Service providers that process data for us today are Apple or Google
-          (payments and app distribution), RevenueCat (purchase status), and
-          Vercel (website hosting, analytics, and performance). We may disclose
-          information if required by law or to protect rights and safety.
+          (payments and app distribution) and RevenueCat (purchase status). We
+          may disclose information if required by law or to protect rights and
+          safety.
         </p>
       </>
     ),
@@ -249,35 +235,19 @@ const PRIVACY_SECTIONS = [
           purchase records, use your Apple or Google account, or contact us and
           we will help with what we can access.
         </p>
-        <p>
-          If you are in the EU, UK, or another region with similar laws, you
-          may have rights to access, correct, delete, restrict, or export
-          personal data, to object to certain processing, and to complain to a
-          supervisory authority. Garden processing is for providing the app you
-          asked for. Optional website analytics and purchase processing are
-          described above. Contact <EmailLink /> to make a request.
-        </p>
       </>
     ),
   },
   {
     id: "retention-security",
-    title: "10. Retention and security",
+    title: "10. Retention",
     content: (
-      <>
-        <p>
-          Garden data stays until you delete buds, clear app data, clear
-          browser storage, or uninstall. Purchase records are kept by Apple,
-          Google, and RevenueCat according to their retention practices and
-          legal requirements. Support emails are kept as long as needed to
-          respond and keep basic records.
-        </p>
-        <p>
-          We use reasonable safeguards, but no method of storage or
-          transmission is 100% secure. Device passcodes, OS updates, and where
-          you save backup files are part of keeping a local garden safe.
-        </p>
-      </>
+      <p>
+        Garden data stays until you delete buds, clear app data, or uninstall.
+        Purchase records are kept by Apple, Google, and RevenueCat according to
+        their retention practices and legal requirements. Support emails are
+        kept as long as needed to respond and keep basic records.
+      </p>
     ),
   },
   {
@@ -285,9 +255,9 @@ const PRIVACY_SECTIONS = [
     title: "11. International processing",
     content: (
       <p>
-        Garden data is not sent to Buds servers. RevenueCat, Apple, Google, and
-        Vercel may process purchase, hosting, or analytics data in the United
-        States or other countries where they operate.
+        Garden data is not sent to Buds servers. RevenueCat, Apple, and Google
+        may process purchase data in the United States or other countries where
+        they operate.
       </p>
     ),
   },
@@ -298,8 +268,8 @@ const PRIVACY_SECTIONS = [
       <p>
         We may update this Privacy Policy from time to time. The &quot;Last
         updated&quot; date at the top will change when we do. If we add features
-        that collect or share data differently—such as accounts, cloud sync, or
-        analytics in the mobile app—we will update this policy before those
+        that collect or share data differently, such as accounts, cloud sync, or
+        analytics in the mobile app, we will update this policy before those
         features go live.
       </p>
     ),
@@ -326,7 +296,7 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalDocumentPage
       title=".✦ ݁˖ privacy policy ⋆˚✿˖°"
-      description="How Buds handles your information on the web and in the mobile app."
+      description="How the Buds mobile app handles your information."
       lastUpdated={LAST_UPDATED}
       intro={intro}
       sections={PRIVACY_SECTIONS}
