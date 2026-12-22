@@ -19,10 +19,12 @@ type FaqSection = {
   items: FaqItem[];
 };
 
-const SUPPORT_EMAIL = "jpegs.buds@gmail.com";
+const SUPPORT_EMAIL = "buds@JEN-JPEG.COM";
 
 const EMAIL_LINK_CLASS =
   "font-medium text-foreground underline decoration-health-bar-sage/60 underline-offset-2 transition hover:text-health-bar-sage";
+
+const INLINE_LINK_CLASS = EMAIL_LINK_CLASS;
 
 function SupportEmailLink() {
   return (
@@ -41,10 +43,12 @@ const FAQ_SECTIONS: FaqSection[] = [
         question: "What is Buds?",
         answer: (
           <>
-            Buds is a playful friendship health tracker meant to help you be more intentional about the relationships you care about. You
-            plant each friend as a flower bud and keep them healthy by staying in
-            touch. Health slowly fades when you go too long without connecting, and
-            you can log chats, calls, and in-person visits to bring it back up!
+            Buds is a playful friendship health tracker meant to help you be
+            more intentional about the relationships you care about. You plant
+            each friend as a flower bud and keep them healthy by staying in
+            touch. Health slowly fades when you go too long without connecting,
+            and you can log chats, calls, and in-person visits to bring it back
+            up.
           </>
         ),
       },
@@ -60,42 +64,52 @@ const FAQ_SECTIONS: FaqSection[] = [
         answer: (
           <>
             The Buds website at{" "}
-            <Link
-              href="/"
-              className="font-medium text-foreground underline decoration-health-bar-sage/60 underline-offset-2 transition hover:text-health-bar-sage"
-            >
+            <Link href="/" className={INLINE_LINK_CLASS}>
               flower-buds.vercel.app
             </Link>{" "}
-            is free to use in your browser. The mobile app is also free to download. Certain features can be unlocked with a subscription or lifetime purchase ofBuds Pro.
+            is free to use in your browser. The mobile app is free to download.
+            Core garden features stay free. Buds Pro unlocks premium flowers,
+            home-screen widgets, friend groups, and the plans calendar. You can
+            buy Pro as an annual subscription or a lifetime purchase.
           </>
         ),
+      },
+      {
+        id: "buds-pro-trial",
+        question: "How does the Buds Pro trial and subscription work?",
+        answer:
+          "The annual plan includes a 14-day free trial for eligible new subscribers. When the trial ends, the annual subscription starts and renews until you cancel. Lifetime is a one-time purchase and does not renew. The paywall shows the current price before you buy.",
+      },
+      {
+        id: "cancel-restore-pro",
+        question: "How do I cancel or restore Buds Pro?",
+        answer:
+          "Cancel an annual subscription in your Apple ID or Google Play subscription settings. Settings → Buds Pro also has Manage subscription while annual is active. Deleting the app does not cancel a subscription. To restore, open Settings → Buds Pro → Restore purchases on the same App Store or Play account that bought Pro.",
       },
       {
         id: "account-required",
         question: "Do I need an account?",
         answer:
-          "No. Buds does not require a login. Your garden lives directly on your device, but you can export your data.",
+          "No. Buds does not require a login. Your garden lives on your device. You can export an app backup if you want a copy.",
       },
       {
         id: "feature-request",
         question: "Can you add a new feature?",
         answer: (
           <>
-            No guarantees, but we&apos;re always open to feedback on how to improve
-            Buds! Use the feedback form on the settings page of the mobile app, or
-            email us at <SupportEmailLink /> with your thoughts.
+            No guarantees, but we&apos;re always open to feedback on how to
+            improve Buds. Use Settings → Feedback in the mobile app, or email us
+            at <SupportEmailLink />.
           </>
         ),
       },
       {
-        id: "feature-request",
+        id: "flower-request",
         question: "Can you add a new flower type?",
         answer: (
           <>
-            New flower types will be added over time for Buds
-            Pro users. Feel free to request a new flower type in the feedback form on the
-            settings page of the mobile app, or email us at <SupportEmailLink />{" "}
-            with your thoughts.
+            New flower types are added over time for Buds Pro. Request one in
+            Settings → Feedback, or email us at <SupportEmailLink />.
           </>
         ),
       },
@@ -108,13 +122,13 @@ const FAQ_SECTIONS: FaqSection[] = [
         id: "where-is-data-stored",
         question: "Where is my data stored?",
         answer:
-          "On your device only. The website saves data in your browser's local storage. The mobile app saves data locally on your phone. Buds does not access your friend data or upload it anywhere.",
+          "Your garden stays on your device. The website saves data in your browser's local storage. The mobile app saves data locally on your phone. We do not upload friend names, notes, or contact details to Buds servers. If you buy Buds Pro, Apple or Google processes payment and RevenueCat receives purchase data so the app can unlock Pro.",
       },
       {
         id: "contacts-calendar",
         question: "Does Buds read my phone contacts or calendar?",
         answer:
-          "No. You enter friend names and contact details yourself. Buds does not access your address book, calendar, or photo library.",
+          "No. You enter friend names and contact details yourself. Buds does not access your address book, system calendar, or photo library. The plans calendar in the app is built from plans you create in Buds.",
       },
       {
         id: "sell-data-ads",
@@ -126,24 +140,29 @@ const FAQ_SECTIONS: FaqSection[] = [
         id: "other-users-see-friends",
         question: "Can other Buds users see my friends?",
         answer:
-          "No. There is no server that allows for users to see each other's gardens, since data is stored directly on your device.",
+          "No. There is no server that lets users see each other's gardens. Data is stored on your device.",
+      },
+      {
+        id: "export-privacy",
+        question: "What is in an app backup?",
+        answer:
+          "An exported app backup is a JSON file with your buds, friend groups, settings, names, contact details, notes, and plans. Anyone who gets the file can read it. Keep it somewhere you trust.",
       },
       {
         id: "delete-data",
         question: "How do I delete my data?",
         answer: (
           <>
-            Uninstalling the app will delete all your data. The mobile app also provides an option to clear your data and start fresh. See our{" "}
-            <Link
-              href="/privacy"
-              className="font-medium text-foreground underline decoration-health-bar-sage/60 underline-offset-2 transition hover:text-health-bar-sage"
-            >
+            Delete individual buds in the app, use Clear all data in Settings,
+            or uninstall the app. Uninstalling removes the local garden from
+            that device. It does not cancel Buds Pro. See our{" "}
+            <Link href="/privacy" className={INLINE_LINK_CLASS}>
               privacy policy
             </Link>{" "}
             for more detail.
           </>
         ),
-      }
+      },
     ],
   },
   {
@@ -153,14 +172,21 @@ const FAQ_SECTIONS: FaqSection[] = [
         id: "data-import",
         question: "Can I import my data from the website to the mobile app?",
         answer:
-          "Yes. Click \"edit\" in the website and copy the full JSON data. In the mobile app, click settings->import from the home screen and paste the entire JSON array. Buds with IDs you already have are skipped; new buds are added to the app. Note: data cannot be imported back from the mobile app to the website.",
+          'Yes. On the website, click "edit" and copy the full JSON. In the mobile app, open Settings → Import from website and paste the entire JSON array. Buds with IDs you already have are skipped; new buds are added. Website JSON cannot restore friend groups or app settings. Use an app backup for that.',
+      },
+      {
+        id: "app-backup",
+        question: "How do I back up or move my garden to a new phone?",
+        answer:
+          "In Settings, use Export app backup to save or copy a JSON file. On the new phone, use Restore app backup. Restore replaces the garden on that device. Export before you uninstall or switch phones. We cannot recover a garden we never received.",
       },
       {
         id: "water-fertilize-call",
         question: 'What is "water" vs "sun" vs "fertilize"?',
         answer: (
           <>
-            <strong>Water</strong> means you chatted with that bud this week or had a small interaction. <strong>Sun</strong> is for logging phone
+            <strong>Water</strong> means you chatted with that bud this week or
+            had a small interaction. <strong>Sun</strong> is for logging phone
             or video calls. <strong>Fertilize</strong> is for in-person
             hangouts, which boosts bud health the most.
           </>
@@ -170,13 +196,13 @@ const FAQ_SECTIONS: FaqSection[] = [
         id: "notification-permission",
         question: "Why does Buds need notification permission?",
         answer:
-          "Buds can send local reminders of plans with your buds, or important dates coming up. Notifications are not sent from a server, but scheduled on your device when you use the app.",
+          "Buds can send local reminders of plans with your buds, or important dates coming up. Notifications are scheduled on your device when you use the app. They are not sent from a Buds server. Reminder text may include friend names.",
       },
       {
         id: "home-screen-widget",
         question: "What appears on the home screen widget?",
         answer:
-          "Home screen widgets shows a snapshot of your garden: friends, health, and any plans or important dates today. The displayed buds are the first buds in your garden, which you can reorder within the app.",
+          "Home-screen widgets are a Buds Pro feature on iOS and Android. They show a snapshot of your garden: friends, health, and plans or important dates today. The displayed buds are the first buds in your garden, which you can reorder in the app. If Pro is not active, the widget does not show garden data.",
       },
     ],
   },
@@ -188,10 +214,12 @@ const FAQ_SECTIONS: FaqSection[] = [
         question: 'Import says "Invalid JSON" — what should I copy?',
         answer: (
           <>
-            Copy the <strong>entire</strong> export from the website JSON editor —
-            it should start with <code>[</code> and end with <code>]</code>. Partial
-            copies, trailing commas, or edited fragments will fail. If you see
-            "Wrong format," the paste is valid JSON but not a bud array.
+            For a website import, copy the <strong>entire</strong> export from
+            the website JSON editor. It should start with <code>[</code> and end
+            with <code>]</code>. Partial copies, trailing commas, or edited
+            fragments will fail. If you see &quot;Wrong format,&quot; the paste
+            is valid JSON but not a bud array. App backups use Restore app
+            backup, not Import from website.
           </>
         ),
       },
@@ -199,22 +227,46 @@ const FAQ_SECTIONS: FaqSection[] = [
         id: "lost-data-reinstall",
         question: "I lost my data, can you recover it?",
         answer:
-          "Your data only lives on your device, so we cannot restore your garden from our side. If you exported data from the website or mobile app, you can paste that to import it back into the mobile app.",
+          "Your garden lives on your device, so we cannot restore it from our side. If you exported a website JSON or an app backup, you can import or restore that file. Device backups such as iCloud Backup may also include app data, depending on your OS settings.",
       },
       {
         id: "contact-support",
         question: "How do I contact support?",
         answer: (
           <>
-            Send an email to <SupportEmailLink />. We&apos;ll try to get back to you
-            as soon as possible.
+            Use Settings → Feedback in the mobile app, or email{" "}
+            <SupportEmailLink />. We&apos;ll try to get back to you as soon as
+            possible.
           </>
         ),
       },
     ],
   },
-]
-const LAST_UPDATED = "July 4, 2026";
+  {
+    title: "Legal",
+    items: [
+      {
+        id: "privacy-policy",
+        question: "Where is the privacy policy?",
+        answer: (
+          <>
+            Read the{" "}
+            <Link href="/privacy" className={INLINE_LINK_CLASS}>
+              privacy policy
+            </Link>{" "}
+            and{" "}
+            <Link href="/terms" className={INLINE_LINK_CLASS}>
+              terms of service
+            </Link>
+            .
+          </>
+        ),
+      },
+    ],
+  },
+];
+
+const LAST_UPDATED = "December 21, 2026";
 
 export default function FaqPage() {
   return (
@@ -225,8 +277,7 @@ export default function FaqPage() {
             frequently asked questions ✿
           </h1>
           <p className="mt-3 font-pangolin text-[1.05rem] leading-snug text-foreground sm:text-[1.15rem]">
-            Last updated{" "}
-            {LAST_UPDATED}.
+            Last updated {LAST_UPDATED}.
           </p>
         </header>
 
@@ -273,25 +324,16 @@ export default function FaqPage() {
         <footer className="mt-10 space-y-4 border-t border-neutral-100 pt-5 text-[0.95rem] text-neutral-500 sm:text-[1rem]">
           <p className="font-pangolin text-foreground/80">
             See also{" "}
-            <Link
-              href="/faq"
-              className="font-medium text-foreground underline decoration-health-bar-sage/60 underline-offset-2 transition hover:text-health-bar-sage"
-            >
+            <Link href="/faq" className={INLINE_LINK_CLASS}>
               FAQ
             </Link>
             ,{" "}
-            <Link
-              href="/privacy"
-              className="font-medium text-foreground underline decoration-health-bar-sage/60 underline-offset-2 transition hover:text-health-bar-sage"
-            >
+            <Link href="/privacy" className={INLINE_LINK_CLASS}>
               privacy policy
             </Link>
             , and{" "}
-            <Link
-              href="/terms"
-              className="font-medium text-foreground underline decoration-health-bar-sage/60 underline-offset-2 transition hover:text-health-bar-sage"
-            >
-              terms of use
+            <Link href="/terms" className={INLINE_LINK_CLASS}>
+              terms of service
             </Link>
             .
           </p>

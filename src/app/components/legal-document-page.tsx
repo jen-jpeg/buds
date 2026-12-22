@@ -84,7 +84,7 @@ export default function LegalDocumentPage({
               href="/terms"
               className="font-medium text-foreground underline decoration-health-bar-sage/60 underline-offset-2 transition hover:text-health-bar-sage"
             >
-              terms of use
+              terms of service
             </Link>
             .
           </p>
